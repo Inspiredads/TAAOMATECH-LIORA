@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TAOMA TECH | Member Registration</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f7f4;
+    color: #29251f;
+}
+
+header {
+    background: #fff;
+    padding: 22px 18px;
+    text-align: center;
+    border-bottom: 1px solid #eee9df;
+}
+
+.logo {
+    color: #88652f;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+header p {
+    color: #888;
+    font-size: 12px;
+    margin-top: 7px;
+}
+
+.container {
+    max-width: 470px;
+    margin: 35px auto;
+    padding: 30px 24px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+h2 {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 28px;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input, select {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 19px;
+    border: 1px solid #ddd8ce;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+    background: #fff;
+}
+
+input:focus, select:focus {
+    border-color: #a47a3d;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: #896632;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #705126;
+}
+
+.login {
+    text-align: center;
+    margin-top: 22px;
+    font-size: 13px;
+}
+
+.login a {
+    color: #896632;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #999;
+    font-size: 12px;
+}
+
+footer strong {
+    color: #896632;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">TAOMA TECH</div>
+    <p>Light With Endless Opportunities</p>
+</header>
+
+<div class="container">
+
+    <h2>Create Account</h2>
+
+    <p class="subtitle">
+        Join our membership community today.
+    </p>
+
+    <form id="registerForm">
+
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your full name" required>
+
+        <label>Username</label>
+        <input type="text" placeholder="Choose a username" required>
+
+        <label>Email Address</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <label>Phone Number</label>
+        <input type="tel" placeholder="Enter your phone number" required>
+
+        <label>Select Membership Package</label>
+        <select id="package" required>
+            <option value="">Choose a package</option>
+            <option value="basic">Basic Membership</option>
+            <option value="standard">Standard Membership</option>
+            <option value="premium">Premium Membership</option>
+        </select>
+
+        <label>Password</label>
+        <input type="password" placeholder="Create a password" required>
+
+        <label>Confirm Password</label>
+        <input type="password" placeholder="Confirm your password" required>
+
+        <button type="submit">CREATE ACCOUNT</button>
+
+    </form>
+
+    <div class="login">
+        Already have an account?
+        <a href="#">Login</a>
+    </div>
+
+</div>
+
+<footer>
+    Powered by <strong>TAOMA TECH</strong>
+</footer>
+
+<script>
+document.getElementById("registerForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    alert("Registration interface ready. Account creation will be enabled after backend integration.");
+});
+</script>
+
+</body>
+</html>
