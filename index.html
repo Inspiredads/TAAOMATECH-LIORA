@@ -5,367 +5,355 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>LIORA | Membership</title>
 
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --gold: #f2ca70;
-  --gold-dark: #bd8734;
-  --brown: #30180f;
-  --brown-light: #492819;
-  --cream: #fff4df;
-  --muted: #c3a995;
+    --gold: #f2ca70;
+    --gold-dark: #bd8734;
+    --brown: #30180f;
+    --brown-light: #492819;
+    --cream: #fff4df;
+    --muted: #c3a995;
 }
 
 * {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
 body {
-  min-height: 100vh;
-  background: #1d0d08;
-  color: var(--cream);
-  font-family: 'DM Sans', sans-serif;
-  padding: 22px 14px;
+    min-height: 100vh;
+    padding: 24px 16px;
+    background: #100804;
+    color: var(--cream);
+    font-family: 'DM Sans', sans-serif;
 }
 
 .container {
-  max-width: 660px;
-  margin: auto;
-  padding: 40px 34px 35px;
-  border: 1px solid #856039;
-  border-radius: 30px;
-  background: linear-gradient(145deg, #472719, #2c150e 75%);
-  box-shadow: 0 15px 50px rgba(0,0,0,.35);
+    width: 100%;
+    max-width: 390px;
+    margin: 0 auto;
+    padding: 25px 22px;
+    background: linear-gradient(145deg, #492819, #30180f);
+    border: 1px solid #987044;
+    border-radius: 23px;
+    box-shadow: 0 15px 40px #0007;
 }
 
 .brand {
-  text-align: center;
-  padding-bottom: 35px;
-  border-bottom: 1px solid rgba(242,202,112,.18);
+    text-align: center;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #735036;
 }
 
 .logo {
-  width: 118px;
-  height: 118px;
-  margin: auto;
-  border-radius: 27px;
-  background: linear-gradient(145deg,#ff9900,#ffda62);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  color: white;
-  font-size: 48px;
-  font-weight: 800;
-  box-shadow: 0 8px 25px rgba(255,174,37,.15);
+    width: 68px;
+    height: 68px;
+    margin: auto auto 12px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #ff9f00, #ffdc68);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 29px;
+    font-weight: bold;
 }
 
 .brand h1 {
-  font-family: 'Playfair Display',serif;
-  font-size: 54px;
-  letter-spacing: 9px;
-  color: var(--gold);
-  margin-top: 22px;
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    letter-spacing: 5px;
+    color: var(--gold);
 }
 
-.tagline {
-  color: #dfc18b;
-  letter-spacing: 4px;
-  font-size: 13px;
-  margin-top: 8px;
+.brand p {
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: var(--muted);
+    margin-top: 5px;
 }
 
 .welcome {
-  text-align: center;
-  margin: 35px 0;
+    text-align: center;
+    padding: 23px 0 18px;
 }
 
-.eyebrow {
-  color: var(--gold);
-  letter-spacing: 5px;
-  font-size: 14px;
-  font-weight: 700;
+.welcome span {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 4px;
+    font-weight: bold;
 }
 
 .welcome h2 {
-  font-family: 'Playfair Display',serif;
-  font-size: 39px;
-  margin: 20px 0 12px;
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    margin: 12px 0 7px;
 }
 
 .welcome p {
-  color: #cbb8aa;
-  font-size: 19px;
+    color: var(--muted);
+    font-size: 14px;
 }
 
 .tabs {
-  display: flex;
-  background: #1d0d08;
-  border: 1px solid #795333;
-  border-radius: 19px;
-  padding: 7px;
-  margin-bottom: 32px;
+    display: flex;
+    background: #1c0c06;
+    border: 1px solid #765338;
+    border-radius: 15px;
+    padding: 5px;
+    margin-bottom: 22px;
 }
 
 .tabs button {
-  flex: 1;
-  padding: 18px 8px;
-  border: none;
-  border-radius: 13px;
-  background: transparent;
-  color: #d4c1b5;
-  font-size: 17px;
-  font-weight: 700;
-  cursor: pointer;
+    width: 50%;
+    padding: 13px 5px;
+    border: none;
+    border-radius: 10px;
+    background: transparent;
+    color: var(--cream);
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
 }
 
 .tabs button.active {
-  background: linear-gradient(110deg,#e9b94f,#ffdc82);
-  color: #28140a;
+    background: linear-gradient(120deg, #e9b94f, #ffdf80);
+    color: #291508;
 }
 
 .form-group {
-  margin-bottom: 23px;
+    margin-bottom: 15px;
 }
 
 label {
-  display: block;
-  margin-bottom: 12px;
-  font-size: 17px;
-  font-weight: 700;
-  color: #e8d8ca;
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 7px;
 }
 
 input, select {
-  width: 100%;
-  height: 78px;
-  padding: 0 22px;
-  background: #1e0e08;
-  border: 1px solid #785438;
-  border-radius: 16px;
-  outline: none;
-  color: #fff3e3;
-  font-family: inherit;
-  font-size: 18px;
-}
-
-input::placeholder {
-  color: #907e72;
+    width: 100%;
+    height: 54px;
+    padding: 0 14px;
+    background: #1b0c06;
+    border: 1px solid #765338;
+    border-radius: 12px;
+    color: white;
+    font-size: 14px;
+    outline: none;
+    font-family: inherit;
 }
 
 input:focus, select:focus {
-  border-color: var(--gold);
-  box-shadow: 0 0 0 2px rgba(242,202,112,.12);
+    border-color: var(--gold);
+}
+
+input::placeholder {
+    color: #907d70;
 }
 
 select option {
-  background: #30180f;
-  color: white;
+    background: #30180f;
 }
 
-.password-wrap {
-  position: relative;
+.primary-btn {
+    width: 100%;
+    padding: 16px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(110deg, #e7b84c, #ffdf83);
+    color: #291508;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
 }
 
-.password-wrap input {
-  padding-right: 65px;
-}
-
-.eye {
-  position: absolute;
-  right: 20px;
-  top: 50%;
-  transform: translateY(-50%);
-  cursor: pointer;
-  color: var(--gold);
-  font-size: 23px;
-}
-
-.submit {
-  width: 100%;
-  height: 82px;
-  border: none;
-  border-radius: 17px;
-  margin-top: 6px;
-  background: linear-gradient(110deg,#e8b94e,#ffda7c);
-  color: #281408;
-  font-size: 19px;
-  font-weight: 800;
-  letter-spacing: 2px;
-  cursor: pointer;
+.primary-btn:active {
+    transform: scale(.98);
 }
 
 .secure {
-  text-align: center;
-  margin-top: 30px;
-  color: #d7bd91;
-  font-size: 15px;
-}
-
-.terms {
-  text-align: center;
-  color: #a99382;
-  font-size: 13px;
-  line-height: 1.8;
-  margin-top: 24px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 18px;
 }
 
 .footer {
-  text-align: center;
-  color: #a99483;
-  margin: 32px auto 10px;
-  font-size: 15px;
+    text-align: center;
+    color: #a99483;
+    font-size: 11px;
+    margin-top: 22px;
 }
 
 .footer strong {
-  color: var(--gold);
-  letter-spacing: 1px;
+    color: var(--gold);
 }
 
 .hidden {
-  display: none;
+    display: none !important;
 }
+
+/* PAYMENT PAGE */
+
+.payment-box {
+    margin: 22px 0;
+    padding: 18px;
+    background: #1b0c06;
+    border: 1px solid #765338;
+    border-radius: 15px;
+}
+
+.payment-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 13px 0;
+    font-size: 13px;
+}
+
+.payment-row span {
+    color: var(--muted);
+}
+
+.payment-row strong {
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.payment-note {
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.7;
+    margin: 20px 0;
+}
+
+.copy-btn {
+    border: 1px solid var(--gold);
+    background: transparent;
+    color: var(--gold);
+    padding: 5px 9px;
+    border-radius: 7px;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+.back-btn {
+    display: block;
+    margin: 15px auto 0;
+    background: transparent;
+    color: var(--gold);
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+/* CONFIRMATION MODAL */
+
+.modal {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    background: #000b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.modal-box {
+    width: 100%;
+    max-width: 380px;
+    padding: 30px 22px;
+    background: #3c2115;
+    border: 1px solid var(--gold-dark);
+    border-radius: 22px;
+    text-align: center;
+}
+
+.modal-box h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    margin: 15px 0 22px;
+}
+
+.modal-box button {
+    width: 100%;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    margin-bottom: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.yes-btn {
+    background: var(--gold);
+    color: #291508;
+}
+
+.no-btn {
+    background: transparent;
+    color: var(--gold);
+}
+
+/* MOBILE SIZE CONTROL */
 
 @media(max-width:480px) {
-  body {
-    padding: 8px 6px;
-  }
 
-  .container {
-    padding: 14px 13px;
-    border-radius: 18px;
-  }
+    body {
+        padding: 14px 12px;
+    }
 
-  .logo {
-    width: 65px;
-    height: 65px;
-  }
+    .container {
+        max-width: 380px;
+        padding: 20px 16px;
+        border-radius: 19px;
+    }
 
-  .brand {
-    padding-bottom: 16px;
-  }
+    .logo {
+        width: 58px;
+        height: 58px;
+        font-size: 24px;
+    }
 
-  .brand h1 {
-    font-size: 27px;
-    margin-top: 9px;
-    letter-spacing: 5px;
-  }
+    .brand h1 {
+        font-size: 29px;
+    }
 
-  .tagline {
-    font-size: 8px;
-    letter-spacing: 1.5px;
-  }
+    .welcome h2 {
+        font-size: 25px;
+    }
 
-  .welcome {
-    margin: 16px 0;
-  }
+    .welcome {
+        padding: 18px 0 15px;
+    }
 
-  .eyebrow {
-    font-size: 10px;
-  }
+    input, select {
+        height: 49px;
+        font-size: 13px;
+    }
 
-  .welcome h2 {
-    font-size: 22px;
-    margin: 9px 0 6px;
-  }
+    .form-group {
+        margin-bottom: 13px;
+    }
 
-  .welcome p {
-    font-size: 12px;
-  }
+    .primary-btn {
+        padding: 14px;
+        font-size: 13px;
+    }
 
-  .tabs {
-    padding: 4px;
-    margin-bottom: 15px;
-  }
-
-  .tabs button {
-    padding: 10px 5px;
-    font-size: 12px;
-  }
-
-  .form-group {
-    margin-bottom: 11px;
-  }
-
-  label {
-    font-size: 12px;
-    margin-bottom: 6px;
-  }
-
-  input, select {
-    height: 44px;
-    padding: 0 11px;
-    font-size: 12px;
-    border-radius: 9px;
-  }
-
-  .submit {
-    height: 47px;
-    font-size: 13px;
-  }
-
-  .secure {
-    margin-top: 13px;
-    font-size: 10px;
-  }
-
-  .terms {
-    font-size: 9px;
-    margin-top: 10px;
-  }
-}
-
-  .welcome h2 {
-    font-size: 29px;
-    margin: 14px 0 8px;
-  }
-
-  .welcome p {
-    font-size: 15px;
-  }
-
-  .tabs {
-    padding: 5px;
-    margin-bottom: 20px;
-  }
-
-  .tabs button {
-    padding: 13px 6px;
-    font-size: 14px;
-  }
-
-  .form-group {
-    margin-bottom: 16px;
-  }
-
-  label {
-    font-size: 15px;
-    margin-bottom: 8px;
-  }
-
-  input, select {
-    height: 58px;
-    padding: 0 15px;
-    font-size: 15px;
-    border-radius: 12px;
-  }
-
-  .submit {
-    height: 62px;
-    font-size: 16px;
-  }
-
-  .secure {
-    margin-top: 20px;
-    font-size: 13px;
-  }
-
-  .terms {
-    font-size: 11px;
-    margin-top: 16px;
-  }
+    .payment-box {
+        padding: 14px;
+    }
 }
 </style>
 </head>
@@ -374,137 +362,328 @@ select option {
 
 <main class="container">
 
-  <header class="brand">
-    <div class="logo">‹›</div>
-    <h1>LIORA</h1>
-    <p class="tagline">LIGHT WITH ENDLESS OPPORTUNITIES</p>
-  </header>
+    <!-- BRAND HEADER -->
 
-  <section class="welcome">
-    <div class="eyebrow">WELCOME</div>
-    <h2 id="heading">Create your account</h2>
-    <p id="subheading">Begin your LIORA membership journey.</p>
-  </section>
+    <header class="brand">
+        <div class="logo">‹›</div>
+        <h1>LIORA</h1>
+        <p>LIGHT WITH ENDLESS OPPORTUNITIES</p>
+    </header>
 
-  <div class="tabs">
-    <button class="active" id="registerTab" onclick="showRegister()">Create account</button>
-    <button id="loginTab" onclick="showLogin()">Sign in</button>
-  </div>
+    <!-- REGISTRATION PAGE -->
 
-  <form id="registerForm">
+    <section id="registerPage">
 
-    <div class="form-group">
-      <label>Full name</label>
-      <input type="text" placeholder="Enter your full name" required>
-    </div>
+        <div class="welcome">
+            <span>WELCOME</span>
+            <h2>Create your account</h2>
+            <p>Begin your LIORA membership journey.</p>
+        </div>
 
-    <div class="form-group">
-      <label>Username</label>
-      <input type="text" placeholder="Choose a username" required>
-    </div>
+        <div class="tabs">
+            <button id="registerTab" class="active"
+            onclick="showRegister()">Create account</button>
 
-    <div class="form-group">
-      <label>Email address</label>
-      <input type="email" placeholder="Enter your email address" required>
-    </div>
+            <button id="loginTab"
+            onclick="showLogin()">Sign in</button>
+        </div>
 
-    <div class="form-group">
-      <label>Phone number</label>
-      <input type="tel" placeholder="Enter your phone number" required>
-    </div>
+        <form id="registerForm">
 
-    <div class="form-group">
-      <label>Available package</label>
-      <select required>
-        <option value="">Select your package</option>
-        <option value="Share Holder">Share Holder — ₦15,000</option>
-        <option value="Entry Level">Entry Level — ₦8,500</option>
-      </select>
-    </div>
+            <div class="form-group">
+                <label>Full name</label>
+                <input type="text" id="fullname"
+                placeholder="Enter your full name" required>
+            </div>
 
-    <div class="form-group">
-      <label>Password</label>
-      <div class="password-wrap">
-        <input type="password" id="password" placeholder="Create a password" required>
-        <span class="eye" onclick="togglePassword('password')">◎</span>
-      </div>
-    </div>
+            <div class="form-group">
+                <label>Username</label>
+                <input type="text" id="username"
+                placeholder="Choose a username" required>
+            </div>
 
-    <button class="submit" type="submit">CREATE ACCOUNT</button>
+            <div class="form-group">
+                <label>Email address</label>
+                <input type="email" id="email"
+                placeholder="Enter your email address" required>
+            </div>
 
-  </form>
+            <div class="form-group">
+                <label>Phone number</label>
+                <input type="tel" id="phone"
+                placeholder="Enter your phone number" required>
+            </div>
 
-  <form id="loginForm" class="hidden">
+            <div class="form-group">
+                <label>Available package</label>
+                <select id="package" required>
+                    <option value="">Select your package</option>
+                    <option value="Share Holder"
+                    data-price="15000">
+                        Share Holder — ₦15,000
+                    </option>
+                    <option value="Entry Level"
+                    data-price="8500">
+                        Entry Level — ₦8,500
+                    </option>
+                </select>
+            </div>
 
-    <div class="form-group">
-      <label>Email address</label>
-      <input type="email" placeholder="Enter your email address" required>
-    </div>
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" id="password"
+                placeholder="Create a password" required minlength="6">
+            </div>
 
-    <div class="form-group">
-      <label>Password</label>
-      <div class="password-wrap">
-        <input type="password" id="loginPassword" placeholder="Enter your password" required>
-        <span class="eye" onclick="togglePassword('loginPassword')">◎</span>
-      </div>
-    </div>
+            <div class="form-group">
+                <label>Confirm password</label>
+                <input type="password" id="confirmPassword"
+                placeholder="Confirm your password" required>
+            </div>
 
-    <button class="submit" type="submit">SIGN IN</button>
+            <button type="submit" class="primary-btn">
+                CREATE ACCOUNT
+            </button>
 
-  </form>
+        </form>
 
-  <div class="secure">♧ &nbsp; Secure member access</div>
+        <p class="secure">◇ Secure member access</p>
 
-  <p class="terms">
-    By continuing, you agree to follow LIORA's membership terms and policies.
-  </p>
+        <p class="payment-note">
+            By continuing, you agree to follow LIORA's
+            membership terms and policies.
+        </p>
+
+    </section>
+
+    <!-- LOGIN PAGE -->
+
+    <section id="loginPage" class="hidden">
+
+        <div class="welcome">
+            <span>WELCOME BACK</span>
+            <h2>Sign in to LIORA</h2>
+            <p>Continue your membership journey.</p>
+        </div>
+
+        <form id="loginForm">
+
+            <div class="form-group">
+                <label>Username or email</label>
+                <input type="text"
+                placeholder="Enter username or email" required>
+            </div>
+
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password"
+                placeholder="Enter your password" required>
+            </div>
+
+            <button class="primary-btn" type="submit">
+                SIGN IN
+            </button>
+
+        </form>
+
+        <button class="back-btn" onclick="showRegister()">
+            Create a new account
+        </button>
+
+    </section>
+
+    <!-- PAYMENT PAGE -->
+
+    <section id="paymentPage" class="hidden">
+
+        <div class="welcome">
+            <span>ACCOUNT ACTIVATION</span>
+            <h2>Bank transfer</h2>
+            <p>Complete your membership payment.</p>
+        </div>
+
+        <div class="payment-box">
+
+            <div class="payment-row">
+                <span>Bank</span>
+                <strong>FairMoney</strong>
+            </div>
+
+            <div class="payment-row">
+                <span>Account name</span>
+                <strong>SKILLEDGE NETWORK</strong>
+            </div>
+
+            <div class="payment-row">
+                <span>Account number</span>
+                <strong>
+                    2021396774
+                    <button class="copy-btn"
+                    onclick="copyAccount()">COPY</button>
+                </strong>
+            </div>
+
+            <div class="payment-row">
+                <span>Activation amount</span>
+                <strong id="paymentAmount">₦15,000</strong>
+            </div>
+
+        </div>
+
+        <p class="payment-note">
+            After transferring, confirm below.
+            You will open the support chat and
+            attach your payment screenshot yourself.
+        </p>
+
+        <button class="primary-btn"
+        onclick="showConfirmation()">
+            CLICK HERE TO SUBMIT YOUR PAYMENT PROOF
+        </button>
+
+        <button class="back-btn"
+        onclick="backToRegister()">
+            Go back
+        </button>
+
+    </section>
+
+    <footer class="footer">
+        © 2026 LIORA. All rights reserved.
+        <br><br>
+        Powered by <strong>TAAOMA TECH</strong>
+    </footer>
 
 </main>
 
-<footer class="footer">
-  © 2026 LIORA. All rights reserved.
-  <br><br>
-  Powered by <strong>TAAOMA TECH</strong>
-</footer>
+<!-- PAYMENT CONFIRMATION -->
+
+<div id="confirmationModal" class="modal hidden">
+
+    <div class="modal-box">
+
+        <div class="logo">!</div>
+
+        <h2>Are you sure you have completed your Payment?</h2>
+
+        <button class="yes-btn" onclick="confirmPayment()">
+            YES
+        </button>
+
+        <button class="no-btn" onclick="closeConfirmation()">
+            NO
+        </button>
+
+    </div>
+
+</div>
 
 <script>
 
-function showLogin() {
-  document.getElementById('registerForm').classList.add('hidden');
-  document.getElementById('loginForm').classList.remove('hidden');
+const telegramLink = "https://t.me/Glamour_Oficial";
 
-  document.getElementById('heading').textContent = 'Welcome back';
-  document.getElementById('subheading').textContent = 'Sign in to your LIORA account.';
-
-  document.getElementById('loginTab').classList.add('active');
-  document.getElementById('registerTab').classList.remove('active');
-}
+let selectedAmount = 15000;
 
 function showRegister() {
-  document.getElementById('loginForm').classList.add('hidden');
-  document.getElementById('registerForm').classList.remove('hidden');
 
-  document.getElementById('heading').textContent = 'Create your account';
-  document.getElementById('subheading').textContent = 'Begin your LIORA membership journey.';
+    document.getElementById("registerPage").classList.remove("hidden");
+    document.getElementById("loginPage").classList.add("hidden");
+    document.getElementById("paymentPage").classList.add("hidden");
 
-  document.getElementById('registerTab').classList.add('active');
-  document.getElementById('loginTab').classList.remove('active');
+    document.getElementById("registerTab").classList.add("active");
+    document.getElementById("loginTab").classList.remove("active");
 }
 
-function togglePassword(id) {
-  const field = document.getElementById(id);
-  field.type = field.type === 'password' ? 'text' : 'password';
+function showLogin() {
+
+    document.getElementById("registerPage").classList.add("hidden");
+    document.getElementById("loginPage").classList.remove("hidden");
+    document.getElementById("paymentPage").classList.add("hidden");
+
+    document.getElementById("loginTab").classList.add("active");
+    document.getElementById("registerTab").classList.remove("active");
 }
 
-document.getElementById('registerForm').addEventListener('submit', function(e) {
-  e.preventDefault();
-  alert('Registration backend will be connected in the next stage.');
+function showPayment() {
+
+    document.getElementById("registerPage").classList.add("hidden");
+    document.getElementById("loginPage").classList.add("hidden");
+    document.getElementById("paymentPage").classList.remove("hidden");
+
+}
+
+function backToRegister() {
+    document.getElementById("paymentPage").classList.add("hidden");
+    document.getElementById("registerPage").classList.remove("hidden");
+}
+
+document.getElementById("package").addEventListener("change", function() {
+
+    const option = this.options[this.selectedIndex];
+
+    selectedAmount = Number(option.dataset.price || 0);
+
 });
 
-document.getElementById('loginForm').addEventListener('submit', function(e) {
-  e.preventDefault();
-  alert('Login backend will be connected in the next stage.');
+document.getElementById("registerForm").addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    const password = document.getElementById("password").value;
+    const confirmPassword = document.getElementById("confirmPassword").value;
+
+    if(password !== confirmPassword) {
+        alert("Your passwords do not match.");
+        return;
+    }
+
+    if(selectedAmount === 0) {
+        alert("Please select a membership package.");
+        return;
+    }
+
+    document.getElementById("paymentAmount").textContent =
+        "₦" + selectedAmount.toLocaleString("en-NG");
+
+    showPayment();
+
 });
+
+document.getElementById("loginForm").addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    alert("Login authentication will be activated when the backend is connected.");
+
+});
+
+function copyAccount() {
+
+    navigator.clipboard.writeText("2021396774")
+    .then(() => alert("Account number copied successfully."))
+    .catch(() => alert("Please copy account number: 2021396774"));
+
+}
+
+function showConfirmation() {
+
+    document.getElementById("confirmationModal")
+    .classList.remove("hidden");
+
+}
+
+function closeConfirmation() {
+
+    document.getElementById("confirmationModal")
+    .classList.add("hidden");
+
+}
+
+function confirmPayment() {
+
+    window.location.href = telegramLink;
+
+}
 
 </script>
 
