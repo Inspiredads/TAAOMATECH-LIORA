@@ -3,190 +3,402 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TAOMA TECH | Member Registration</title>
+<title>LIORA | Membership</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
 
 <style>
+:root {
+  --gold: #f2ca70;
+  --gold-dark: #bd8734;
+  --brown: #30180f;
+  --brown-light: #492819;
+  --cream: #fff4df;
+  --muted: #c3a995;
+}
+
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #f8f7f4;
-    color: #29251f;
-}
-
-header {
-    background: #fff;
-    padding: 22px 18px;
-    text-align: center;
-    border-bottom: 1px solid #eee9df;
-}
-
-.logo {
-    color: #88652f;
-    font-size: 25px;
-    font-weight: bold;
-    letter-spacing: 3px;
-}
-
-header p {
-    color: #888;
-    font-size: 12px;
-    margin-top: 7px;
+  min-height: 100vh;
+  background: #1d0d08;
+  color: var(--cream);
+  font-family: 'DM Sans', sans-serif;
+  padding: 22px 14px;
 }
 
 .container {
-    max-width: 470px;
-    margin: 35px auto;
-    padding: 30px 24px;
-    background: white;
-    border-radius: 12px;
-    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  max-width: 660px;
+  margin: auto;
+  padding: 40px 34px 35px;
+  border: 1px solid #856039;
+  border-radius: 30px;
+  background: linear-gradient(145deg, #472719, #2c150e 75%);
+  box-shadow: 0 15px 50px rgba(0,0,0,.35);
 }
 
-h2 {
-    text-align: center;
-    font-size: 24px;
-    margin-bottom: 10px;
+.brand {
+  text-align: center;
+  padding-bottom: 35px;
+  border-bottom: 1px solid rgba(242,202,112,.18);
 }
 
-.subtitle {
-    text-align: center;
-    color: #888;
-    font-size: 13px;
-    margin-bottom: 28px;
+.logo {
+  width: 118px;
+  height: 118px;
+  margin: auto;
+  border-radius: 27px;
+  background: linear-gradient(145deg,#ff9900,#ffda62);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 48px;
+  font-weight: 800;
+  box-shadow: 0 8px 25px rgba(255,174,37,.15);
+}
+
+.brand h1 {
+  font-family: 'Playfair Display',serif;
+  font-size: 54px;
+  letter-spacing: 9px;
+  color: var(--gold);
+  margin-top: 22px;
+}
+
+.tagline {
+  color: #dfc18b;
+  letter-spacing: 4px;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.welcome {
+  text-align: center;
+  margin: 35px 0;
+}
+
+.eyebrow {
+  color: var(--gold);
+  letter-spacing: 5px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.welcome h2 {
+  font-family: 'Playfair Display',serif;
+  font-size: 39px;
+  margin: 20px 0 12px;
+}
+
+.welcome p {
+  color: #cbb8aa;
+  font-size: 19px;
+}
+
+.tabs {
+  display: flex;
+  background: #1d0d08;
+  border: 1px solid #795333;
+  border-radius: 19px;
+  padding: 7px;
+  margin-bottom: 32px;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 18px 8px;
+  border: none;
+  border-radius: 13px;
+  background: transparent;
+  color: #d4c1b5;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tabs button.active {
+  background: linear-gradient(110deg,#e9b94f,#ffdc82);
+  color: #28140a;
+}
+
+.form-group {
+  margin-bottom: 23px;
 }
 
 label {
-    display: block;
-    font-size: 13px;
-    font-weight: bold;
-    margin-bottom: 8px;
+  display: block;
+  margin-bottom: 12px;
+  font-size: 17px;
+  font-weight: 700;
+  color: #e8d8ca;
 }
 
 input, select {
-    width: 100%;
-    padding: 14px;
-    margin-bottom: 19px;
-    border: 1px solid #ddd8ce;
-    border-radius: 7px;
-    outline: none;
-    font-size: 14px;
-    background: #fff;
+  width: 100%;
+  height: 78px;
+  padding: 0 22px;
+  background: #1e0e08;
+  border: 1px solid #785438;
+  border-radius: 16px;
+  outline: none;
+  color: #fff3e3;
+  font-family: inherit;
+  font-size: 18px;
+}
+
+input::placeholder {
+  color: #907e72;
 }
 
 input:focus, select:focus {
-    border-color: #a47a3d;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 2px rgba(242,202,112,.12);
 }
 
-button {
-    width: 100%;
-    padding: 15px;
-    background: #896632;
-    color: white;
-    border: none;
-    border-radius: 7px;
-    font-size: 15px;
-    font-weight: bold;
-    cursor: pointer;
+select option {
+  background: #30180f;
+  color: white;
 }
 
-button:hover {
-    background: #705126;
+.password-wrap {
+  position: relative;
 }
 
-.login {
-    text-align: center;
-    margin-top: 22px;
-    font-size: 13px;
+.password-wrap input {
+  padding-right: 65px;
 }
 
-.login a {
-    color: #896632;
-    text-decoration: none;
-    font-weight: bold;
+.eye {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: var(--gold);
+  font-size: 23px;
 }
 
-footer {
-    text-align: center;
-    padding: 25px;
-    color: #999;
-    font-size: 12px;
+.submit {
+  width: 100%;
+  height: 82px;
+  border: none;
+  border-radius: 17px;
+  margin-top: 6px;
+  background: linear-gradient(110deg,#e8b94e,#ffda7c);
+  color: #281408;
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  cursor: pointer;
 }
 
-footer strong {
-    color: #896632;
+.secure {
+  text-align: center;
+  margin-top: 30px;
+  color: #d7bd91;
+  font-size: 15px;
 }
 
+.terms {
+  text-align: center;
+  color: #a99382;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-top: 24px;
+}
+
+.footer {
+  text-align: center;
+  color: #a99483;
+  margin: 32px auto 10px;
+  font-size: 15px;
+}
+
+.footer strong {
+  color: var(--gold);
+  letter-spacing: 1px;
+}
+
+.hidden {
+  display: none;
+}
+
+@media(max-width:480px) {
+  body {
+    padding: 12px 10px;
+  }
+
+  .container {
+    padding: 30px 24px;
+    border-radius: 25px;
+  }
+
+  .logo {
+    width: 118px;
+    height: 118px;
+  }
+
+  .brand h1 {
+    font-size: 48px;
+  }
+
+  .welcome h2 {
+    font-size: 35px;
+  }
+
+  input, select {
+    height: 78px;
+    font-size: 17px;
+  }
+
+  .tabs button {
+    font-size: 16px;
+  }
+}
 </style>
 </head>
 
 <body>
 
-<header>
-    <div class="logo">TAOMA TECH</div>
-    <p>Light With Endless Opportunities</p>
-</header>
+<main class="container">
 
-<div class="container">
+  <header class="brand">
+    <div class="logo">‹›</div>
+    <h1>LIORA</h1>
+    <p class="tagline">LIGHT WITH ENDLESS OPPORTUNITIES</p>
+  </header>
 
-    <h2>Create Account</h2>
+  <section class="welcome">
+    <div class="eyebrow">WELCOME</div>
+    <h2 id="heading">Create your account</h2>
+    <p id="subheading">Begin your LIORA membership journey.</p>
+  </section>
 
-    <p class="subtitle">
-        Join our membership community today.
-    </p>
+  <div class="tabs">
+    <button class="active" id="registerTab" onclick="showRegister()">Create account</button>
+    <button id="loginTab" onclick="showLogin()">Sign in</button>
+  </div>
 
-    <form id="registerForm">
+  <form id="registerForm">
 
-        <label>Full Name</label>
-        <input type="text" placeholder="Enter your full name" required>
-
-        <label>Username</label>
-        <input type="text" placeholder="Choose a username" required>
-
-        <label>Email Address</label>
-        <input type="email" placeholder="Enter your email" required>
-
-        <label>Phone Number</label>
-        <input type="tel" placeholder="Enter your phone number" required>
-
-        <label>Select Membership Package</label>
-        <select id="package" required>
-            <option value="">Choose a package</option>
-            <option value="basic">Basic Membership</option>
-            <option value="standard">Standard Membership</option>
-            <option value="premium">Premium Membership</option>
-        </select>
-
-        <label>Password</label>
-        <input type="password" placeholder="Create a password" required>
-
-        <label>Confirm Password</label>
-        <input type="password" placeholder="Confirm your password" required>
-
-        <button type="submit">CREATE ACCOUNT</button>
-
-    </form>
-
-    <div class="login">
-        Already have an account?
-        <a href="#">Login</a>
+    <div class="form-group">
+      <label>Full name</label>
+      <input type="text" placeholder="Enter your full name" required>
     </div>
 
-</div>
+    <div class="form-group">
+      <label>Username</label>
+      <input type="text" placeholder="Choose a username" required>
+    </div>
 
-<footer>
-    Powered by <strong>TAOMA TECH</strong>
+    <div class="form-group">
+      <label>Email address</label>
+      <input type="email" placeholder="Enter your email address" required>
+    </div>
+
+    <div class="form-group">
+      <label>Phone number</label>
+      <input type="tel" placeholder="Enter your phone number" required>
+    </div>
+
+    <div class="form-group">
+      <label>Available package</label>
+      <select required>
+        <option value="">Select your package</option>
+        <option value="Share Holder">Share Holder — ₦15,000</option>
+        <option value="Entry Level">Entry Level — ₦8,500</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label>Password</label>
+      <div class="password-wrap">
+        <input type="password" id="password" placeholder="Create a password" required>
+        <span class="eye" onclick="togglePassword('password')">◎</span>
+      </div>
+    </div>
+
+    <button class="submit" type="submit">CREATE ACCOUNT</button>
+
+  </form>
+
+  <form id="loginForm" class="hidden">
+
+    <div class="form-group">
+      <label>Email address</label>
+      <input type="email" placeholder="Enter your email address" required>
+    </div>
+
+    <div class="form-group">
+      <label>Password</label>
+      <div class="password-wrap">
+        <input type="password" id="loginPassword" placeholder="Enter your password" required>
+        <span class="eye" onclick="togglePassword('loginPassword')">◎</span>
+      </div>
+    </div>
+
+    <button class="submit" type="submit">SIGN IN</button>
+
+  </form>
+
+  <div class="secure">♧ &nbsp; Secure member access</div>
+
+  <p class="terms">
+    By continuing, you agree to follow LIORA's membership terms and policies.
+  </p>
+
+</main>
+
+<footer class="footer">
+  © 2026 LIORA. All rights reserved.
+  <br><br>
+  Powered by <strong>TAAOMA TECH</strong>
 </footer>
 
 <script>
-document.getElementById("registerForm").addEventListener("submit", function(e) {
-    e.preventDefault();
-    alert("Registration interface ready. Account creation will be enabled after backend integration.");
+
+function showLogin() {
+  document.getElementById('registerForm').classList.add('hidden');
+  document.getElementById('loginForm').classList.remove('hidden');
+
+  document.getElementById('heading').textContent = 'Welcome back';
+  document.getElementById('subheading').textContent = 'Sign in to your LIORA account.';
+
+  document.getElementById('loginTab').classList.add('active');
+  document.getElementById('registerTab').classList.remove('active');
+}
+
+function showRegister() {
+  document.getElementById('loginForm').classList.add('hidden');
+  document.getElementById('registerForm').classList.remove('hidden');
+
+  document.getElementById('heading').textContent = 'Create your account';
+  document.getElementById('subheading').textContent = 'Begin your LIORA membership journey.';
+
+  document.getElementById('registerTab').classList.add('active');
+  document.getElementById('loginTab').classList.remove('active');
+}
+
+function togglePassword(id) {
+  const field = document.getElementById(id);
+  field.type = field.type === 'password' ? 'text' : 'password';
+}
+
+document.getElementById('registerForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  alert('Registration backend will be connected in the next stage.');
 });
+
+document.getElementById('loginForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  alert('Login backend will be connected in the next stage.');
+});
+
 </script>
 
 </body>
