@@ -578,114 +578,132 @@ select option {
 
 </div>
 
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
+const sb = supabase.createClient(
+  "https://xptsjysszfphmpmjyinv.supabase.co",
+  "sb_publishable_qn9pBVLJyYEFJo3zsHDSOA_lqSU7fOU"
+);
 
 const telegramLink = "https://t.me/Glamour_Oficial";
-
 let selectedAmount = 15000;
 
 function showRegister() {
-
-    document.getElementById("registerPage").classList.remove("hidden");
-    document.getElementById("loginPage").classList.add("hidden");
-    document.getElementById("paymentPage").classList.add("hidden");
-
-    document.getElementById("registerTab").classList.add("active");
-    document.getElementById("loginTab").classList.remove("active");
+  document.getElementById("registerPage").classList.remove("hidden");
+  document.getElementById("loginPage").classList.add("hidden");
+  document.getElementById("paymentPage").classList.add("hidden");
 }
 
 function showLogin() {
-
-    document.getElementById("registerPage").classList.add("hidden");
-    document.getElementById("loginPage").classList.remove("hidden");
-    document.getElementById("paymentPage").classList.add("hidden");
-
-    document.getElementById("loginTab").classList.add("active");
-    document.getElementById("registerTab").classList.remove("active");
+  document.getElementById("registerPage").classList.add("hidden");
+  document.getElementById("loginPage").classList.remove("hidden");
+  document.getElementById("paymentPage").classList.add("hidden");
 }
 
 function showPayment() {
-
-    document.getElementById("registerPage").classList.add("hidden");
-    document.getElementById("loginPage").classList.add("hidden");
-    document.getElementById("paymentPage").classList.remove("hidden");
-
+  document.getElementById("registerPage").classList.add("hidden");
+  document.getElementById("loginPage").classList.add("hidden");
+  document.getElementById("paymentPage").classList.remove("hidden");
 }
 
 function backToRegister() {
-    document.getElementById("paymentPage").classList.add("hidden");
-    document.getElementById("registerPage").classList.remove("hidden");
+  document.getElementById("paymentPage").classList.add("hidden");
+  document.getElementById("registerPage").classList.remove("hidden");
 }
 
 document.getElementById("package").addEventListener("change", function() {
-
-    const option = this.options[this.selectedIndex];
-
-    selectedAmount = Number(option.dataset.price || 0);
-
+  const option = this.options[this.selectedIndex];
+  selectedAmount = Number(option.dataset.price || 0);
 });
 
-document.getElementById("registerForm").addEventListener("submit", function(e) {
+document.getElementById("registerForm").addEventListener("submit", async function(e) {
+  e.preventDefault();
 
-    e.preventDefault();
+  const fullname = document.getElementById("fullname").value.trim();
+  const username = document.getElementById("username").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const password = document.getElementById("password").value;
+  const confirmPassword = document.getElementById("confirmPassword").value;
 
-    const password = document.getElementById("password").value;
-    const confirmPassword = document.getElementById("confirmPassword").value;
+  if (password !== confirmPassword) {
+    alert("Your passwords do not match.");
+    return;
+  }
 
-    if(password !== confirmPassword) {
-        alert("Your passwords do not match.");
-        return;
+  if (!selectedAmount) {
+    alert("Please select a membership package.");
+    return;
+  }
+
+  const { data, error } = await sb.auth.signUp({
+    email,
+    password,
+    options: {
+      data: {
+        full_name: fullname,
+        username: username,
+        phone: phone
+      }
     }
+  });
 
-    if(selectedAmount === 0) {
-        alert("Please select a membership package.");
-        return;
-    }
+  if (error) {
+    alert(error.message);
+    return;
+  }
 
-    document.getElementById("paymentAmount").textContent =
-        "₦" + selectedAmount.toLocaleString("en-NG");
+  if (!data.session) {
+    alert("Registration successful. Please check your email to confirm your account, then log in.");
+    showLogin();
+    return;
+  }
 
-    showPayment();
+  document.getElementById("paymentAmount").textContent =
+    "₦" + selectedAmount.toLocaleString("en-NG");
 
+  showPayment();
 });
 
-document.getElementById("loginForm").addEventListener("submit", function(e) {
+document.getElementById("loginForm").addEventListener("submit", async function(e) {
+  e.preventDefault();
 
-    e.preventDefault();
+  const inputs = this.querySelectorAll("input");
+  const email = inputs[0].value.trim();
+  const password = inputs[1].value;
 
-    alert("Login authentication will be activated when the backend is connected.");
+  const { error } = await sb.auth.signInWithPassword({
+    email,
+    password
+  });
 
+  if (error) {
+    alert(error.message);
+    return;
+  }
+
+  alert("Login successful!");
+  showPayment();
 });
 
 function copyAccount() {
-
-    navigator.clipboard.writeText("2033414125")
+  navigator.clipboard.writeText("2033414125")
     .then(() => alert("Account number copied successfully."))
     .catch(() => alert("Please copy account number: 2033414125"));
-
 }
 
 function showConfirmation() {
-
-    document.getElementById("confirmationModal")
-    .classList.remove("hidden");
-
+  document.getElementById("confirmationModal").classList.remove("hidden");
 }
 
 function closeConfirmation() {
-
-    document.getElementById("confirmationModal")
-    .classList.add("hidden");
-
+  document.getElementById("confirmationModal").classList.add("hidden");
 }
 
 function confirmPayment() {
-
-    window.location.href = telegramLink;
-
+  window.location.href = telegramLink;
 }
-
-</script>
+    </script>
 
 </body>
 </html>
