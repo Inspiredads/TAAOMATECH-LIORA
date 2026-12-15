@@ -719,15 +719,17 @@ document.getElementById("registerForm").addEventListener("submit", async functio
     return;
   }
 
-  if (!data.session) {
-    alert("Registration successful. Please check your email to confirm your account, then log in.");
-    showLogin();
-    return;
-  }
+    if (!data.session) {
+  localStorage.setItem("pendingPackage", document.getElementById("package").value);
+  alert("Registration successful! Please confirm your email, then sign in.");
+  showLogin();
+  return;
+}
 
-  await createPendingPayment(
-  document.getElementById("package").value
-);
+document.getElementById("memberName").textContent = fullname;
+localStorage.setItem("pendingPackage", document.getElementById("package").value);
+showDashboard();
+});
 });
 
 document.getElementById("loginForm").addEventListener("submit", async function(e) {
