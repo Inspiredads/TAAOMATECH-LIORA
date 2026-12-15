@@ -678,10 +678,9 @@ document.getElementById("registerForm").addEventListener("submit", async functio
     return;
   }
 
-  document.getElementById("paymentAmount").textContent =
-    "₦" + selectedAmount.toLocaleString("en-NG");
-
-  showPayment();
+  await createPendingPayment(
+  document.getElementById("package").value
+);
 });
 
 document.getElementById("loginForm").addEventListener("submit", async function(e) {
