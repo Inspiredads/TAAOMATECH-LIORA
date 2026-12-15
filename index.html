@@ -587,7 +587,26 @@ const sb = supabase.createClient(
 
 const telegramLink = "https://t.me/Glamour_Oficial";
 let selectedAmount = 15000;
+async function createPendingPayment(packageName) {
+  const { data, error } = await sb.rpc(
+    "create_membership_payment",
+    { p_package_name: packageName }
+  );
 
+  if (error) {
+    alert(error.message);
+    return false;
+  }
+
+  const payment = data[0];
+
+  document.getElementById("paymentAmount").textContent =
+    "₦" + Number(payment.amount).toLocaleString("en-NG");
+
+  localStorage.removeItem("pendingPackage");
+  showPayment();
+  return true;
+}
 function showRegister() {
   document.getElementById("registerPage").classList.remove("hidden");
   document.getElementById("loginPage").classList.add("hidden");
