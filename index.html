@@ -491,7 +491,54 @@ select option {
         </button>
 
     </section>
+<!-- MEMBER DASHBOARD -->
+<section id="dashboardPage" class="hidden">
 
+  <header class="brand">
+    <div class="logo">‹›</div>
+    <h1>LIORA</h1>
+    <p>LIGHT WITH ENDLESS OPPORTUNITIES</p>
+  </header>
+
+  <div class="welcome">
+    <span>MEMBER DASHBOARD</span>
+    <h2>Welcome, <span id="memberName">Member</span></h2>
+    <p>Your LIORA membership space</p>
+  </div>
+
+  <div class="payment-box">
+    <h3>ACCOUNT STATUS</h3>
+    <p id="membershipStatus">NOT ACTIVATED</p>
+    <button class="primary-btn" onclick="showPayment()">
+      ACTIVATE ACCOUNT
+    </button>
+  </div>
+
+  <div class="payment-box">
+    <h3>WALLET OVERVIEW</h3>
+    <h2 id="walletBalance">₦0</h2>
+    <p>Available balance</p>
+    <p>Reserved withdrawals: ₦0</p>
+    <button class="primary-btn" disabled>WITHDRAW</button>
+  </div>
+
+  <h2>Your Membership Features</h2>
+
+  <div class="payment-box">🎁 Free Powerbank 🔒</div>
+  <div class="payment-box">💰 Dividend 🔒</div>
+  <div class="payment-box">👥 Influencers Status View 🔒</div>
+  <div class="payment-box">📦 Product / Brand Recommendation 🔒</div>
+  <div class="payment-box">💳 LIORA Loan 🔒</div>
+
+  <h2>Recent Transactions</h2>
+  <p>Your transaction history will appear here.</p>
+
+  <button class="back-btn"
+    onclick="sb.auth.signOut().then(() => showLogin())">
+    LOG OUT
+  </button>
+
+</section>
     <!-- PAYMENT PAGE -->
 
     <section id="paymentPage" class="hidden">
