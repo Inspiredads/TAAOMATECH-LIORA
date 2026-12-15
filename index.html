@@ -758,8 +758,16 @@ document.getElementById("loginForm").addEventListener("submit", async function(e
     return;
   }
 
-  alert("Login successful!");
-  showPayment();
+  const { data: userData } = await sb.auth.getUser();
+const { data: profile } = await sb.from("profiles")
+  .select("full_name")
+  .eq("id", userData.user.id)
+  .single();
+
+document.getElementById("memberName").textContent =
+  profile?.full_name || email;
+
+showDashboard();
 });
 
 function copyAccount() {
