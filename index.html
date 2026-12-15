@@ -657,24 +657,33 @@ async function createPendingPayment(packageName) {
 function showRegister() {
   document.getElementById("registerPage").classList.remove("hidden");
   document.getElementById("loginPage").classList.add("hidden");
+  document.getElementById("dashboardPage").classList.add("hidden");
   document.getElementById("paymentPage").classList.add("hidden");
 }
 
 function showLogin() {
   document.getElementById("registerPage").classList.add("hidden");
   document.getElementById("loginPage").classList.remove("hidden");
+  document.getElementById("dashboardPage").classList.add("hidden");
   document.getElementById("paymentPage").classList.add("hidden");
+}
+
+function showDashboard() {
+  document.getElementById("registerPage").classList.add("hidden");
+  document.getElementById("loginPage").classList.add("hidden");
+  document.getElementById("paymentPage").classList.add("hidden");
+  document.getElementById("dashboardPage").classList.remove("hidden");
 }
 
 function showPayment() {
   document.getElementById("registerPage").classList.add("hidden");
   document.getElementById("loginPage").classList.add("hidden");
+  document.getElementById("dashboardPage").classList.add("hidden");
   document.getElementById("paymentPage").classList.remove("hidden");
 }
 
 function backToRegister() {
-  document.getElementById("paymentPage").classList.add("hidden");
-  document.getElementById("registerPage").classList.remove("hidden");
+  showRegister();
 }
 
 document.getElementById("package").addEventListener("change", function() {
