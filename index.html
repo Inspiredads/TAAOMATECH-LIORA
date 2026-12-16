@@ -795,7 +795,14 @@ function copyAccount() {
     .catch(() => alert("Please copy account number: 2033414125"));
 }
 
-function showConfirmation() {
+function showLockModal() {
+  document.getElementById("lockModal").classList.remove("hidden");
+}
+
+function closeLockModal() {
+  document.getElementById("lockModal").classList.add("hidden");
+}
+    function showConfirmation() {
   document.getElementById("confirmationModal").classList.remove("hidden");
 }
 
