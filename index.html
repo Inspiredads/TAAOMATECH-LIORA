@@ -626,7 +626,23 @@ WITHDRAW
         </button>
 
     </div>
+<!-- WITHDRAW LOCK MODAL -->
+<div id="lockModal" class="modal hidden">
+  <div class="modal-box">
+    <div class="logo">🔒</div>
+    <p>LIORA MEMBERSHIP</p>
+    <h2>Your account is locked.</h2>
+    <p>Activate to unlock all features and withdrawal access.</p>
 
+    <button class="primary-btn" onclick="closeLockModal(); showPayment();">
+      ACTIVATE NOW
+    </button>
+
+    <button class="back-btn" onclick="closeLockModal()">
+      CANCEL
+    </button>
+  </div>
+</div>
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
